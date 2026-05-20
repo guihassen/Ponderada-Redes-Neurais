@@ -16,11 +16,8 @@ Atividade ponderada da disciplina de Redes Neurais. O projeto implementa modelos
 ## Estrutura do Projeto
 
 ```
-├── Ponderada_RedesNeurais_Final.ipynb   # Notebook principal
-├── modelo_imdb.pkl                      # Modelo IMDB exportado
-├── modelo_b2w.pkl                       # Modelo B2W exportado
-├── b2w_com_predicoes.csv                # Dataset B2W com predições e confiança
-└── README.md
+── Ponderada_RedesNeurais_Final.ipynb   # Notebook principal
+── README.md
 ```
 
 ---
